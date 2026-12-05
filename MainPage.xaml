@@ -1,1 +1,137 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AquastoreApp.MainPage"
+             Title="Aquastore Canada East">
 
+    <ScrollView>
+        <Grid RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto">
+
+            <!-- Top navigation -->
+            <Grid Grid.Row="0" Padding="24,18" BackgroundColor="#FFFFFF" ColumnDefinitions="*,Auto">
+                <VerticalStackLayout Spacing="2">
+                    <Label Text="AQUASTORE" FontAttributes="Bold" FontSize="24" TextColor="#123B5D" />
+                    <Label Text="CANADA EAST" FontAttributes="Bold" FontSize="11" TextColor="#54A6C4" />
+                </VerticalStackLayout>
+
+                <HorizontalStackLayout Grid.Column="1" Spacing="22" VerticalOptions="Center">
+                    <Label Text="Home" TextColor="#123B5D" FontAttributes="Bold" />
+                    <Label Text="Services" TextColor="#4D5D6B" />
+                    <Label Text="Products" TextColor="#4D5D6B" />
+                    <Label Text="Resources" TextColor="#4D5D6B" />
+                    <Button Text="Contact Us" BackgroundColor="#123B5D" TextColor="White" CornerRadius="6" Padding="18,10" Clicked="ContactButton_Clicked" />
+                </HorizontalStackLayout>
+            </Grid>
+
+            <!-- Hero -->
+            <Grid Grid.Row="1" HeightRequest="410" BackgroundColor="#123B5D">
+                <Grid.Background>
+                    <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                        <GradientStop Color="#123B5D" Offset="0" />
+                        <GradientStop Color="#1D6684" Offset="1" />
+                    </LinearGradientBrush>
+                </Grid.Background>
+
+                <Ellipse Fill="#FFFFFF" Opacity="0.06" WidthRequest="520" HeightRequest="520"
+                         TranslationX="250" TranslationY="-240" />
+
+                <VerticalStackLayout Padding="42,64,42,32" Spacing="18" MaximumWidthRequest="760"
+                                     HorizontalOptions="Start" VerticalOptions="Center">
+                    <Label Text="STORAGE SOLUTIONS BUILT FOR CANADA"
+                           FontSize="12" FontAttributes="Bold" TextColor="#9DD7E9" />
+                    <Label Text="Welcome to Aquastore Canada East"
+                           FontSize="44" FontAttributes="Bold" TextColor="White"
+                           LineHeight="1.05" />
+                    <Label Text="An authorized Aquastore dealer providing top-quality liquid and solid storage and cover solutions throughout Canada."
+                           FontSize="17" TextColor="#E9F3F7" LineHeight="1.45" MaximumWidthRequest="620" />
+                    <Button Text="Learn More" BackgroundColor="#FFFFFF" TextColor="#123B5D"
+                            FontAttributes="Bold" CornerRadius="6" Padding="24,12"
+                            HorizontalOptions="Start" Clicked="LearnMoreButton_Clicked" />
+                </VerticalStackLayout>
+            </Grid>
+
+            <!-- About -->
+            <Grid Grid.Row="2" Padding="42,64" ColumnDefinitions="*,*" ColumnSpacing="42">
+                <VerticalStackLayout Spacing="14" VerticalOptions="Center">
+                    <Label Text="ABOUT AQUASTORE CANADA EAST" FontSize="12" FontAttributes="Bold" TextColor="#57A8C4" />
+                    <Label Text="Proven storage. Unmatched durability."
+                           FontSize="32" FontAttributes="Bold" TextColor="#123B5D" />
+                    <Label Text="As a leader in the manufacturing industry, Aquastore Canada East provides top-quality liquid and solid storage and cover solutions across Canada. Our ability to design and manufacture CST’s patented, innovative and durable designs makes us uniquely qualified to deliver reliable storage solutions."
+                           FontSize="16" TextColor="#5B6A74" LineHeight="1.55" />
+                </VerticalStackLayout>
+
+                <Border Grid.Column="1" Stroke="Transparent" BackgroundColor="#EAF3F6" StrokeShape="RoundRectangle 12" Padding="36">
+                    <VerticalStackLayout Spacing="18">
+                        <Label Text="Why Aquastore?" FontSize="22" FontAttributes="Bold" TextColor="#123B5D" />
+                        <Label Text="✓ Patented CST storage designs" TextColor="#405765" />
+                        <Label Text="✓ Customized for Canadian projects" TextColor="#405765" />
+                        <Label Text="✓ Durable liquid and solid solutions" TextColor="#405765" />
+                        <Label Text="✓ Industry standards and regulations" TextColor="#405765" />
+                    </VerticalStackLayout>
+                </Border>
+            </Grid>
+
+            <!-- Products -->
+            <Grid Grid.Row="3" Padding="42,54" RowDefinitions="Auto,Auto" RowSpacing="30" BackgroundColor="#F4F7F8">
+                <VerticalStackLayout Spacing="8">
+                    <Label Text="OUR PRODUCTS" FontSize="12" FontAttributes="Bold" TextColor="#57A8C4" />
+                    <Label Text="Solutions for every requirement" FontSize="32" FontAttributes="Bold" TextColor="#123B5D" />
+                </VerticalStackLayout>
+
+                <Grid Grid.Row="1" ColumnDefinitions="*,*,*" ColumnSpacing="18">
+                    <Border Stroke="#DCE7EA" StrokeShape="RoundRectangle 10" BackgroundColor="White" Padding="24">
+                        <VerticalStackLayout Spacing="12">
+                            <Label Text="AQUASTORE®" FontSize="20" FontAttributes="Bold" TextColor="#123B5D" />
+                            <Label Text="Engineered storage solutions for water, wastewater, fire protection and more." TextColor="#60727D" LineHeight="1.4" />
+                            <Button Text="Learn more" TextColor="#123B5D" BackgroundColor="Transparent" HorizontalOptions="Start" Padding="0" Clicked="ProductButton_Clicked" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Border Grid.Column="1" Stroke="#DCE7EA" StrokeShape="RoundRectangle 10" BackgroundColor="White" Padding="24">
+                        <VerticalStackLayout Spacing="12">
+                            <Label Text="TecTank®" FontSize="20" FontAttributes="Bold" TextColor="#123B5D" />
+                            <Label Text="Reliable bolted tank technology tailored to specialized storage applications." TextColor="#60727D" LineHeight="1.4" />
+                            <Button Text="Learn more" TextColor="#123B5D" BackgroundColor="Transparent" HorizontalOptions="Start" Padding="0" Clicked="ProductButton_Clicked" />
+                        </VerticalStackLayout>
+                    </Border>
+
+                    <Border Grid.Column="2" Stroke="#DCE7EA" StrokeShape="RoundRectangle 10" BackgroundColor="White" Padding="24">
+                        <VerticalStackLayout Spacing="12">
+                            <Label Text="OptiDome®" FontSize="20" FontAttributes="Bold" TextColor="#123B5D" />
+                            <Label Text="Advanced cover solutions designed for performance, durability and protection." TextColor="#60727D" LineHeight="1.4" />
+                            <Button Text="Learn more" TextColor="#123B5D" BackgroundColor="Transparent" HorizontalOptions="Start" Padding="0" Clicked="ProductButton_Clicked" />
+                        </VerticalStackLayout>
+                    </Border>
+                </Grid>
+            </Grid>
+
+            <!-- Expertise -->
+            <Grid Grid.Row="4" Padding="42,58" ColumnDefinitions="1.3*,*" ColumnSpacing="42">
+                <VerticalStackLayout Spacing="14">
+                    <Label Text="OUR EXPERTISE" FontSize="12" FontAttributes="Bold" TextColor="#57A8C4" />
+                    <Label Text="Decades of experience. One trusted team." FontSize="32" FontAttributes="Bold" TextColor="#123B5D" />
+                    <Label Text="With decades of experience, Aquastore Canada East has the expertise to deliver reliable and efficient storage solutions. Our skilled professionals work closely with clients to understand specific requirements and provide customized solutions that meet industry standards and regulations."
+                           FontSize="16" TextColor="#5B6A74" LineHeight="1.55" />
+                </VerticalStackLayout>
+
+                <Border Grid.Column="1" BackgroundColor="#123B5D" Stroke="Transparent" StrokeShape="RoundRectangle 12" Padding="28">
+                    <VerticalStackLayout Spacing="10">
+                        <Label Text="Start your project" FontSize="24" FontAttributes="Bold" TextColor="White" />
+                        <Label Text="Speak with our team about your storage or cover requirements." TextColor="#D9EAF0" LineHeight="1.4" />
+                        <Button Text="Contact Us" BackgroundColor="#FFFFFF" TextColor="#123B5D" FontAttributes="Bold" HorizontalOptions="Start" CornerRadius="6" Clicked="ContactButton_Clicked" />
+                    </VerticalStackLayout>
+                </Border>
+            </Grid>
+
+            <!-- Footer -->
+            <Grid Grid.Row="5" Padding="42,28" ColumnDefinitions="*,Auto" BackgroundColor="#0B2C45">
+                <Label Text="© 2026 CST Industries, Inc. - Aquastore Canada" TextColor="#BFD1DB" FontSize="13" />
+                <HorizontalStackLayout Grid.Column="1" Spacing="14">
+                    <Label Text="Facebook" TextColor="#BFD1DB" FontSize="13" />
+                    <Label Text="LinkedIn" TextColor="#BFD1DB" FontSize="13" />
+                    <Label Text="YouTube" TextColor="#BFD1DB" FontSize="13" />
+                </HorizontalStackLayout>
+            </Grid>
+        </Grid>
+    </ScrollView>
+</ContentPage>

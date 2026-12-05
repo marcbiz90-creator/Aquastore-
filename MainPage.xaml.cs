@@ -7,27 +7,18 @@ public partial class MainPage : ContentPage
         InitializeComponent();
     }
 
-    private async void QuoteButton_Clicked(object sender, EventArgs e)
+    private async void LearnMoreButton_Clicked(object sender, EventArgs e)
     {
-        await DisplayAlert(
-            "Quote Request",
-            "Quote module coming soon.",
-            "OK");
+        await DisplayAlert("About Aquastore Canada East", "Aquastore Canada East provides liquid and solid storage and cover solutions throughout Canada.", "OK");
     }
 
-    private async void ServiceButton_Clicked(object sender, EventArgs e)
+    private async void ContactButton_Clicked(object sender, EventArgs e)
     {
-        await DisplayAlert(
-            "Service Request",
-            "Service module coming soon.",
-            "OK");
+        await DisplayAlert("Contact Us", "Our Aquastore team is ready to discuss your storage or cover requirements.", "OK");
     }
 
-    private async void ProjectsButton_Clicked(object sender, EventArgs e)
+    private async void ProductButton_Clicked(object sender, EventArgs e)
     {
-        await DisplayAlert(
-            "Projects",
-            "Project gallery coming soon.",
-            "OK");
+        await DisplayAlert("Aquastore Products", "Learn more about AQUASTORE®, TecTank®, and OptiDome® solutions.", "OK");
     }
 }
